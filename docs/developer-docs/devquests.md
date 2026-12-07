@@ -60,6 +60,28 @@ Outside exceptions explicitly written in the individual quest rules, quests of e
 3. You may request to be tracked for a Legacy quest once you reach a minimum threshold toward the overall goal as determined in the rules of each individual quest.
 4. The DevQuest team will conduct Legacy quest sweeps periodically. This includes updating the status of everyone being tracked and announcing in [`#devquest`](https://discord.com/channels/310192285306454017/842845740078334002) changes in developers’ progress toward these quests. This means you don’t need to contact the DevQuest team concerning Legacy quests once you are being tracked unless you have questions or concerns.
 
+## Wheel Spin Rules
+
+[DQ6](#_006-the-unwanted), [DQ19](#_019-wheel-of-genres), [DQ23](#_023-well-of-wishes), and [DQ25](#_025-year-we-go) use wheels to assign random goals. For these quests, contact the DevQuest team to request a spin and receive a random goal assigned to you. You are allowed to spin again to change your random goal **three months** after your last spin. The first spin for each quest is always free.
+
+You need a respin token to spin again. You can only have one respin token at a time for each quest, and you may only earn a new respin token if you do not currently have one. You can earn new respin tokens by completing one of the following tasks and informing the DevQuest team:
+- Resolve (not close) 10 tickets from inactive devs (these may be used towards [DQ1](#_001-ticket-massacre) Ticket Massacre)
+- Earn [DQ3](#_003-singles-in-your-area) Singles in Your Area
+- Update 10 achievements toward [DQ5](#_005-trigger-happy) Trigger Happy
+- Earn a point towards [DQ2](#_002-retro-renovator) Retro Renovator or [DQ13](#_013-complete-me) complete.me
+- Make a set for [DQ16](#_016-wish-this-set) Wish This Set
+
+These tasks must be completed after your last spin. For example, you cannot use an old Wish This Set game you released prior to spinning.
+
+## New DevQuest Suggestions
+
+New quests become available periodically with no fixed release schedule.  The DevQuest team is always considering new ideas for quests. If you have suggestions for a new quest, submit the following info to the DevQuest team:
+- **Type** - Set Creation, Maintenance, or Legacy
+- **Goal** - A brief description of the target objective of the quest. Examples: "Develop a set for such-and-such system," "Develop a holiday-themed set," "Create dynamic rich presence for 10 games," etc.
+- **Rules** - List any specific guidelines and criteria required to complete the goal/objective. Examples: Are retail, hacks, homebrews, prototypes, unlicensed/aftermarket, or subsets allowed? Is there a minimum achievement count? Are there minor exceptions that result in half-credit? Do submissions need to be pre-approved?
+- **Reasoning** - Why do you think this concept would work well as a quest for developers?
+- **Suggested Quest Name** - Optional as this will be discussed and decided by the DevQuest team
+
 ## The Quests
 
 ### 001 [Ticket Massacre](https://retroachievements.org/game/15940)
@@ -465,25 +487,3 @@ A list of eligible users and their current request lists of 10 or more requested
 1. Assigned year must match the earliest release date regardless of region for the game on the set's specific system.
 2. Hacks, homebrews, demos, prototypes, unlicensed, and aftermarket games are not allowed. This also means that homebrew systems such as Arduboy and WASM-4 are not allowed.
 3. You receive one respin token for free. See the [Wheel Spin Rules](#wheel-spin-devquest-rules) for more details.
-
-## Wheel Spin Rules
-
-[DQ6](#_006-the-unwanted), [DQ19](#_019-wheel-of-genres), [DQ23](#_023-well-of-wishes), and [DQ25](#_025-year-we-go) use wheels to assign random goals. For these quests, contact the DevQuest team to request a spin and receive a random goal assigned to you. You are allowed to spin again to change your random goal **three months** after your last spin. The first spin for each quest is always free.
-
-You need a respin token to spin again. You can only have one respin token at a time for each quest, and you may only earn a new respin token if you do not currently have one. You can earn new respin tokens by completing one of the following tasks and informing the DevQuest team:
-- Resolve (not close) 10 tickets from inactive devs (these may be used towards [DQ1](#_001-ticket-massacre) Ticket Massacre)
-- Earn [DQ3](#_003-singles-in-your-area) Singles in Your Area
-- Update 10 achievements toward [DQ5](#_005-trigger-happy) Trigger Happy
-- Earn a point towards [DQ2](#_002-retro-renovator) Retro Renovator or [DQ13](#_013-complete-me) complete.me
-- Make a set for [DQ16](#_016-wish-this-set) Wish This Set
-
-These tasks must be completed after your last spin. For example, you cannot use an old Wish This Set game you released prior to spinning.
-
-## New DevQuest Suggestions
-
-New quests become available periodically with no fixed release schedule.  The DevQuest team is always considering new ideas for quests. If you have suggestions for a new quest, submit the following info to the DevQuest team:
-- **Type** - Set Creation, Maintenance, or Legacy
-- **Goal** - A brief description of the target objective of the quest. Examples: "Develop a set for such-and-such system," "Develop a holiday-themed set," "Create dynamic rich presence for 10 games," etc.
-- **Rules** - List any specific guidelines and criteria required to complete the goal/objective. Examples: Are retail, hacks, homebrews, prototypes, unlicensed/aftermarket, or subsets allowed? Is there a minimum achievement count? Are there minor exceptions that result in half-credit? Do submissions need to be pre-approved?
-- **Reasoning** - Why do you think this concept would work well as a quest for developers?
-- **Suggested Quest Name** - Optional as this will be discussed and decided by the DevQuest team
