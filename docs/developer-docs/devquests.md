@@ -13,25 +13,24 @@ There are 3 types of DevQuests:
 - Maintenance - Repair and update content and structure of existing sets
 - Legacy - Complete a set of achievements representing long-term developer goals.
 
+Contact the DevQuest team through one of the following methods:
+- Ping the DevQuest team on Discord in the [`#devquest`](https://discord.com/channels/310192285306454017/842845740078334002) channel.
+- Send a [site message](https://retroachievements.org/messages/create?to=DevQuest) to the DevQuest team account.
+
 ## General Rules
 
-Outside exceptions explicitly written in the individual quest rules, quests of each type follow the general rules below:
+### All Quests
+
 1. DevQuests are not available for junior developers.
 2. Collaborations are not allowed unless explicitly stated otherwise under individual quest rules.
 3. Before you can receive credit, all work must be completed including any outsourced writing and art assets.
 4. To claim or receive credit towards a quest, contact the DevQuest team with your request, the quest number (ex: DQ11), and a link to the appropriate set page if applicable.
 5. You must request credit within one week of publishing your completed work to receive credit towards a Set Creation or Maintenance quest. If you make a DevQuest claim in advance, this deadline is waived.
-6. Contact the DevQuest team through one of the following methods:
-   - Ping the DevQuest team on Discord in the [`#devquest`](https://discord.com/channels/310192285306454017/842845740078334002) channel.
-   - Send a [site message](https://retroachievements.org/messages/create?to=DevQuest) to the DevQuest team account.
-
-## Type-Specific Rules
 
 ### Set-Creation Quests
 
-1. A set can only contribute to a single quest. For example, if you make a set for a Japan-exclusive game with a female protagonist that was featured on Wish This Set, you have to choose for the set to apply to a single quest among [DQ8](#_008-world-traveler), [DQ16](#_016-wish-this-set) and [DQ24](#_024-she-s-got-this).
-2. Standard set quality or better is expected for DevQuest sets, and sets must contain all content and challenges relevant to the game. If a set appears to be of insufficient effort, it may be rejected at the DevQuest team's discretion. The DevQuest team is happy to suggest improvements for qualification.
-3. The following set page details are expected to be complete when a new set is submitted for credit:
+1. Standard set quality or better is expected for DevQuest sets, and sets must contain all content and challenges relevant to the game. If a set appears to be of insufficient effort, it may be rejected at the DevQuest team's discretion. The DevQuest team is happy to suggest improvements for qualification.
+2. The following set page details are expected to be complete when a new set is submitted for credit:
    - Writing (titles and descriptions)
    - Art assets (game icon, achievement badges, box art, title screenshot, and in-game screenshot)
    - Achievement typing
@@ -39,8 +38,8 @@ Outside exceptions explicitly written in the individual quest rules, quests of e
    - Hubs
    - Releases
    - Metadata: Developer, publisher, and genre (found in Set Management)
-4. Games chosen should have a decent amount of content. Small games such as short hacks, homebrews, and demos may be rejected at the discretion of the DevQuest Team. Contact the DevQuest Team if you have any concerns about eligibility.
-5. A set cannot be used for credit if 50% of the work is already completed before it becomes eligible for the DevQuest. This can happen when new quests are introduced, when a set receives enough requests to be eligible for DQ7, or when a set is featured in Wish This Set making it eligible for DQ16. If a set in progress becomes eligible while you are less than halfway done, please reach out to the team to confirm eligibility.
+3. With the notable exception of [DQ21](#_022-homebrew-heaven), games chosen should have a decent amount of content. Small games such as short hacks, homebrews, and demos may be rejected at the discretion of the DevQuest Team. Contact the DevQuest Team if you have any concerns about eligibility.
+4. A set cannot be used for credit if 50% of the work is already completed before it becomes eligible for the DevQuest. This can happen when new quests are introduced, when a set receives enough requests to be eligible for DQ7, or when a set is featured in Wish This Set making it eligible for DQ16. If a set in progress becomes eligible while you are less than halfway done, please reach out to the team to confirm eligibility.
 
 ### Maintenance Quests
 
@@ -48,17 +47,35 @@ Outside exceptions explicitly written in the individual quest rules, quests of e
 2. General revision rules apply where applicable. Contact the active authors on sets you intend to repair or update. Revision discussions, voting, and claims are required when adding new achievements to a set.
 3. When intending to make changes to rich presence or the logic of leaderboards, post a backup in the game's official forum topic.
 4. You are expected to rigorously test your work before claiming credit for Maintenance quests and to subscribe to tickets on all sets affected.
-5. Every action can only contribute to a single quest, but different independent actions in a single revision can yield credit toward multiple Maintenance quests. For instance, resolving tickets is part of repairing a set for [DQ2](#_002-retro-renovator), so tickets for a DQ2 set cannot be tallied up toward [DQ1](#_001-ticket-massacre). But if you add rich presence, leaderboards and achievements to cover content that was missing in another set, you could get credit for [DQ13](#_013-complete-me), [DQ14](#_014-laudable-leaderboards) and [DQ22](#0_22-this-belonged-in-a-museum).
-6. For set revision Maintenance quests (DQ2, DQ13, and DQ22 dust-offs), contact the DevQuest team to claim a set before beginning work so that the team can verify the existing condition of the set and that the set is on the quest's eligible set list. These quests require a set to be on the eligible set list before attempting work to receive credit.
+5. For set revision Maintenance quests (DQ2, DQ13, and DQ22 dust-offs), contact the DevQuest team to claim a set before beginning work so that the team can verify the existing condition of the set and that the set is on the quest's eligible set list. These quests require a set to be on the eligible set list before attempting work to receive credit.
    - You may contact the DevQuest team to propose adding a set not on an eligible set list, and the team will determine if the set is in suitable condition to qualify.
-7. For miscellaneous Maintenance quests (DQ1, [DQ3](#_003-singles-in-your-area), [DQ5](#_005-trigger-happy) and DQ14), request a column for yourself in the appropriate DevQuest sheet. You should then fill in this column as you complete work towards the quest, and once you believe you have completed the quest, contact the DevQuest team to have your work reviewed.
+6. For miscellaneous Maintenance quests (DQ1, [DQ3](#_003-singles-in-your-area), [DQ5](#_005-trigger-happy) and DQ14), request a column for yourself in the appropriate DevQuest sheet. You should then fill in this column as you complete work towards the quest, and once you believe you have completed the quest, contact the DevQuest team to have your work reviewed.
 
 ### Legacy Quests
 
 1. Legacy quests ([DQ4](#_004-veteran-developer), [DQ15](#_015-console-conqueror) and [DQ20](#_020-genre-conqueror)) are fully retroactive including all work completed as a junior developer. There are no deadlines for Legacy quest credit.
-2. Any work applied as credit to another type of quest (Set Creation or Maintenance) can also be applied to any and all Legacy quests.
-3. You may request to be tracked for a Legacy quest once you reach a minimum threshold toward the overall goal as determined in the rules of each individual quest.
-4. The DevQuest team will conduct Legacy quest sweeps periodically. This includes updating the status of everyone being tracked and announcing in [`#devquest`](https://discord.com/channels/310192285306454017/842845740078334002) changes in developers’ progress toward these quests. This means you don’t need to contact the DevQuest team concerning Legacy quests once you are being tracked unless you have questions or concerns.
+2. You may request to be tracked for a Legacy quest once you reach a minimum threshold toward the overall goal as determined in the rules of each individual quest.
+3. The DevQuest team will conduct Legacy quest sweeps periodically. This includes updating the status of everyone being tracked and announcing in [`#devquest`](https://discord.com/channels/310192285306454017/842845740078334002) changes in developers’ progress toward these quests. This means you don’t need to contact the DevQuest team concerning Legacy quests once you are being tracked unless you have questions or concerns.
+
+## Combining Credit
+
+- Set Creation Quests - A set can only contribute to a single set creation quest. For example, if you make a set for a Japan-exclusive game with a female protagonist that was featured on Wish This Set, you have to choose for the set to apply to a single quest among [DQ8](#_008-world-traveler), [DQ16](#_016-wish-this-set) and [DQ24](#_024-she-s-got-this).
+- Legacy Quests - Any work applied as credit to another type of quest (Set Creation or Maintenance) can also be applied to any and all Legacy quests.
+- Maintenance Quests - Every action can only contribute to a single quest, but different independent actions in a single revision can yield credit toward multiple Maintenance quests. For instance, resolving tickets is part of repairing a set for [DQ2](#_002-retro-renovator), so tickets for a DQ2 set cannot be tallied up toward [DQ1](#_001-ticket-massacre). But if you add rich presence, leaderboards and achievements to cover content that was missing in another set, you could get credit for [DQ13](#_013-complete-me), [DQ14](#_014-laudable-leaderboards) and [DQ22](#0_22-this-belonged-in-a-museum). See the chart below for full Maintenance quest interaction details.
+
+### Maintenance Quest Interactions
+
+|      | DQ1  | DQ2  | DQ3  | DQ5  | DQ13 | DQ14 | DQ22 |
+|:-----|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
+| **[DQ1 Ticket Massacre](#_001-ticket-massacre)**  | :heavy_minus_sign:  | :x:  | :x:  | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :x:  |
+| **[DQ2 Retro Renovator](#_002-retro-renovator)**  | :x:  | :heavy_minus_sign:  | :x:  | :x:  | :heavy_check_mark:  | :heavy_check_mark:  | :x:  |
+| **[DQ3 Singles in Your Area](#_003-singles-in-your-area)**  | :x:  | :x:  | :heavy_minus_sign:  | :x:  | :heavy_check_mark:  | :heavy_check_mark:  | :x:  |
+| **[DQ5 Trigger Happy](#_005-trigger-happy)**  | :heavy_check_mark:  | :x:  | :x:  | :heavy_minus_sign:  | :x:  | :heavy_check_mark:  | :x:  |
+| **[DQ13 complete.me](#_013-complete-me)** | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :x:  | :heavy_minus_sign:  | :heavy_check_mark:  | :heavy_check_mark:  |
+| **[DQ14 Laudable Leaderboards](#_014-laudable-leaderboards)** | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_minus_sign:  | :x:  |
+| **[DQ22 This Belonged in a Museum!](#0_22-this-belonged-in-a-museum)** | :x:  | :x:  | :x:  | :x:  | :heavy_check_mark:  | :x:  | :heavy_minus_sign:  |
+
+
 
 ## Wheel Spin Rules
 
